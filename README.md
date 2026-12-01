@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 358 | 32 |
+| 359 | 32 |
 
 ---
 
@@ -30,8 +30,8 @@
 - [games](#games) (8)
 - [geometry](#geometry) (8)
 - [graph matchings](#graph-matchings) (1)
-- [graphs](#graphs) (18)
-- [greedy](#greedy) (164)
+- [graphs](#graphs) (19)
+- [greedy](#greedy) (165)
 - [hashing](#hashing) (3)
 - [implementation](#implementation) (96)
 - [interactive](#interactive) (1)
@@ -39,7 +39,7 @@
 - [number theory](#number-theory) (27)
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (2)
-- [shortest paths](#shortest-paths) (7)
+- [shortest paths](#shortest-paths) (8)
 - [sortings](#sortings) (48)
 - [strings](#strings) (35)
 - [trees](#trees) (15)
@@ -531,6 +531,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 463D | [Gargari and Permutations](https://codeforces.com/contest/463/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/463/D%20-%20Gargari%20and%20Permutations/solution.cpp) |
+| 545E | [Paths and Trees](https://codeforces.com/contest/545/problem/E) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/545/E%20-%20Paths%20and%20Trees/solution.cpp) |
 | 776D | [The Door Problem](https://codeforces.com/contest/776/problem/D) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/776/D%20-%20The%20Door%20Problem/solution.cpp) |
 | 938D | [Buy a Ticket](https://codeforces.com/contest/938/problem/D) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/938/D%20-%20Buy%20a%20Ticket/solution.cpp) |
 | 1063B | [Labyrinth](https://codeforces.com/contest/1063/problem/B) | 1800 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/1063/B%20-%20Labyrinth/solution.cpp) |
@@ -556,6 +557,7 @@
 | 58A | [Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | [C++20 (GCC 13-64)](https://github.com/NuclearSoap114/cf/blob/HEAD/58/A%20-%20Chat%20room/solution.cpp) |
 | 294B | [Shaass and Bookshelf](https://codeforces.com/contest/294/problem/B) | 1700 | [C++20 (GCC 13-64)](https://github.com/NuclearSoap114/cf/blob/HEAD/294/B%20-%20Shaass%20and%20Bookshelf/solution.cpp) |
 | 448C | [Painting Fence](https://codeforces.com/contest/448/problem/C) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/448/C%20-%20Painting%20Fence/solution.cpp) |
+| 545E | [Paths and Trees](https://codeforces.com/contest/545/problem/E) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/545/E%20-%20Paths%20and%20Trees/solution.cpp) |
 | 1175D | [Array Splitting](https://codeforces.com/contest/1175/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/1175/D%20-%20Array%20Splitting/solution.cpp) |
 | 1209E1 | [Rotate Columns (easy version)](https://codeforces.com/contest/1209/problem/E1) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/1209/E1%20-%20Rotate%20Columns%20(easy%20version)/solution.cpp) |
 | 1245D | [Shichikuji and Power Grid](https://codeforces.com/contest/1245/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/1245/D%20-%20Shichikuji%20and%20Power%20Grid/solution.cpp) |
@@ -1016,6 +1018,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 266B | [Queue at the School](https://codeforces.com/contest/266/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/NuclearSoap114/cf/blob/HEAD/266/B%20-%20Queue%20at%20the%20School/solution.cpp) |
+| 545E | [Paths and Trees](https://codeforces.com/contest/545/problem/E) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/545/E%20-%20Paths%20and%20Trees/solution.cpp) |
 | 938D | [Buy a Ticket](https://codeforces.com/contest/938/problem/D) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/938/D%20-%20Buy%20a%20Ticket/solution.cpp) |
 | 1063B | [Labyrinth](https://codeforces.com/contest/1063/problem/B) | 1800 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/1063/B%20-%20Labyrinth/solution.cpp) |
 | 1245D | [Shichikuji and Power Grid](https://codeforces.com/contest/1245/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/1245/D%20-%20Shichikuji%20and%20Power%20Grid/solution.cpp) |
