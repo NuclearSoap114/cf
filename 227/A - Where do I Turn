@@ -1,17 +1,34 @@
-<h2><a href="https://codeforces.com/contest/227/problem/A" target="_blank" rel="noopener noreferrer">227A — Where do I Turn?</a></h2>
-
-| | |
-|---|---|
-| **Difficulty** | 1300 |
-| **Language** | C++23 (GCC 14-64, msys2) |
-| **Verdict** | ✅ Accepted |
-| **Problem Link** | [Codeforces 227A](https://codeforces.com/contest/227/problem/A) |
-
-## Topics
-`geometry`
-
----
-
-## Problem Statement
-
-<div class="header"><div class="title">A. Where do I Turn?</div><div class="time-limit"><div class="property-title">time limit per test</div>2 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard" style="font-weight: bold"><div class="property-title">input</div>stdin</div><div class="output-file output-standard" style="font-weight: bold"><div class="property-title">output</div>stdout</div></div><div><p>Trouble came from the overseas lands: a three-headed dragon Gorynych arrived. The dragon settled at point <span class="tex-span"><i>C</i></span> and began to terrorize the residents of the surrounding villages.</p><p>A brave hero decided to put an end to the dragon. He moved from point <span class="tex-span"><i>A</i></span> to fight with Gorynych. The hero rode from point <span class="tex-span"><i>A</i></span> along a straight road and met point <span class="tex-span"><i>B</i></span> on his way. The hero knows that in this land for every pair of roads it is true that they are either parallel to each other, or lie on a straight line, or are perpendicular to each other. He also knows well that points <span class="tex-span"><i>B</i></span> and <span class="tex-span"><i>C</i></span> are connected by a road. So the hero must either turn 90 degrees to the left or continue riding straight ahead or turn 90 degrees to the right. But he forgot where the point <span class="tex-span"><i>C</i></span> is located.</p><p>Fortunately, a Brave Falcon flew right by. It can see all three points from the sky. The hero asked him what way to go to get to the dragon's lair.</p><p>If you have not got it, you are the falcon. Help the hero and tell him how to get him to point <span class="tex-span"><i>C</i></span>: turn left, go straight or turn right.</p><p>At this moment the hero is believed to stand at point <span class="tex-span"><i>B</i></span>, turning his back to point <span class="tex-span"><i>A</i></span>.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first input line contains two space-separated integers <span class="tex-span"><i>x</i><sub class="lower-index"><i>a</i></sub>, <i>y</i><sub class="lower-index"><i>a</i></sub></span> <span class="tex-span">(|<i>x</i><sub class="lower-index"><i>a</i></sub>|, |<i>y</i><sub class="lower-index"><i>a</i></sub>| ≤ 10<sup class="upper-index">9</sup>)</span> — the coordinates of point <span class="tex-span"><i>A</i></span>. The second line contains the coordinates of point <span class="tex-span"><i>B</i></span> in the same form, the third line contains the coordinates of point <span class="tex-span"><i>C</i></span>.</p><p>It is guaranteed that all points are pairwise different. It is also guaranteed that either point <span class="tex-span"><i>B</i></span> lies on segment <span class="tex-span"><i>AC</i></span>, or angle <span class="tex-span"><i>ABC</i></span> is right.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Print a single line. If a hero must turn left, print "LEFT" (without the quotes); If he must go straight ahead, print "TOWARDS" (without the quotes); if he should turn right, print "RIGHT" (without the quotes).</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id006165652004423371" id="id0038356235436081865" class="input-output-copier">Copy</div></div><pre id="id006165652004423371">0 0<br>0 1<br>1 1<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id005409215661866261" id="id008916494129909752" class="input-output-copier">Copy</div></div><pre id="id005409215661866261">RIGHT<br></pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id003907021635023564" id="id008502012200571352" class="input-output-copier">Copy</div></div><pre id="id003907021635023564">-1 -1<br>-3 -3<br>-4 -4<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id0016012079308488725" id="id00053655996985214616" class="input-output-copier">Copy</div></div><pre id="id0016012079308488725">TOWARDS<br></pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0096841479437993" id="id007901815587136642" class="input-output-copier">Copy</div></div><pre id="id0096841479437993">-4 -6<br>-3 -7<br>-2 -6<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id007774014917638011" id="id0020520673325865657" class="input-output-copier">Copy</div></div><pre id="id007774014917638011">LEFT<br></pre></div></div></div><div class="note"><div class="section-title">Note</div><p>The picture to the first sample: </p><center><img class="tex-graphics" src="https://espresso.codeforces.com/51994709314cf354083588dd221327f6085f3e1d.png" style="max-width: 100.0%;max-height: 100.0%;"></center><p>The red color shows points A, B and C. The blue arrow shows the hero's direction. The green color shows the hero's trajectory.</p><p>The picture to the second sample: </p><center><img class="tex-graphics" src="https://espresso.codeforces.com/ca0756b9a87ca17c716411138bab0ce4068ec16b.png" style="max-width: 100.0%;max-height: 100.0%;"></center></div>
+#include <bits/stdc++.h>
+using namespace std;
+#define int long long
+ 
+struct point{
+    int x,y;
+};
+ 
+point operator-(point a,point b){
+    return {a.x - b.x,a.y - b.y};
+}
+ 
+int cross(point a,point b){
+    return a.x * b.y - a.y * b.x;
+}
+ 
+void O_o(){
+    point a,b,c;
+    cin >> a.x >> a.y >> b.x >> b.y >> c.x >> c.y;
+    int v = cross(b - a,c - b);
+    if(v > 0)cout << "LEFT" << '
+';
+    else if(v < 0)cout << "RIGHT" << '
+';
+    else cout << "TOWARDS" << '
+';
+}
+ 
+signed main(){
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    O_o();
+    return 0;
+}
