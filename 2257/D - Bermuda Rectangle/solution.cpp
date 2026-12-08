@@ -18,7 +18,6 @@ int T,s,q;
 void O_o(){
     cin >> s >> q;
     V<pii> v;
-    // --------------- d 和 s / d ---------------
     for(int i=1;i*i<=s;i++){
         if(s % i == 0){
             v.pb({i,s / i});
@@ -46,7 +45,6 @@ void O_o(){
     while(q--){
         int x,y;cin >> x >> y;
         int lim = s / y;
-        // int id = lower_bound(v.begin(),v.end(),make_pair(lim,inf)) - v.begin() - 1;
         int id = upper_bound(v.begin(),v.end(),make_pair(lim,inf)) - v.begin() - 1;
         int d = v[id].F;
         if(x <= d){
