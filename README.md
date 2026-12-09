@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 12 | 16 |
+| 13 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (2)
 - [brute force](#brute-force) (2)
@@ -38,6 +38,7 @@
 | 2280C | [Reverse and Double](https://codeforces.com/contest/2280/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/2280/C%20-%20Reverse%20and%20Double/solution.cpp) |
 | 2280D | [Balanced Subsets](https://codeforces.com/contest/2280/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/2280/D%20-%20Balanced%20Subsets/solution.cpp) |
 | 2280E | [Anti-Productive](https://codeforces.com/contest/2280/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/2280/E%20-%20Anti-Productive/solution.cpp) |
+| 2280F | [Meta Graph](https://codeforces.com/contest/2280/problem/F) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/NuclearSoap114/cf/blob/HEAD/2280/F%20-%20Meta%20Graph/solution.cpp) |
 
 ### binary search
 
