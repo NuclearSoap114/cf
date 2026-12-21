@@ -14,16 +14,14 @@ const int inf = 1LL << 62,N = 2e5 + 10;
 const double pi = acos(-1);
 // --------------- AC ---------------
 int T,n,a[N],prime[N],cnt;
-bool isnt[N];
+bool isntp[N];
  
 void init(int n){
-    for(int i = 2;i <= n;i++){
-        if(!isnt[i]){
-            prime[++cnt] = i;
-        }
+    rep(i,2,n){
+        if(!isntp[i])prime[++cnt] = i;
         for(int j = 1;j <= cnt && prime[j] * i <= n;j++){
             int p = prime[j];
-            isnt[p * i] = true;
+            isntp[p * i] = true;
             if(i % p == 0)break;
         }
     }
@@ -34,7 +32,7 @@ void O_o(){
  
     auto make = [&](int x) -> int {
         if(x == 1)return 2;
-        if(!isnt[x])return x;
+        if(!isntp[x])return x;
         return *lower_bound(prime + 1,prime + cnt + 1,x);
     };
  
